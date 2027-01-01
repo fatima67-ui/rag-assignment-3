@@ -1,0 +1,3 @@
+Information security aims for confidentiality, integrity and availability.
+A firewall filters traffic according to rules. Symmetric encryption uses one shared key for both encryption and decryption, while asymmetric encryption uses a public key and a private key.
+A denial of service attack tries to make a service unavailable by flooding it with requests. A man-in-the-middle attack secretly intercepts communication between two parties. A VPN creates an encrypted tunnel over a public network.

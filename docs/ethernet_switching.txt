@@ -1,0 +1,3 @@
+Ethernet is the most common wired LAN technology. Every network interface has a 48-bit MAC address.
+A switch learns which MAC address is reachable on which port by reading the source address of incoming frames. If the destination is unknown, the switch floods the frame to all other ports. A VLAN divides one physical switch into separate broadcast domains.
+The Address Resolution Protocol, ARP, finds the MAC address that belongs to a known IPv4 address on the local network.

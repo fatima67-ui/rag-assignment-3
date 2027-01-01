@@ -1,0 +1,3 @@
+The Domain Name System translates human-readable domain names into IP addresses.
+A resolver first asks a root name server, which points it to the server for the top-level domain, which in turn points it to the authoritative name server for the domain. Answers are cached for a period given by the time to live value.
+Common record types include A for an IPv4 address, AAAA for an IPv6 address, CNAME for an alias and MX for the mail server of a domain.

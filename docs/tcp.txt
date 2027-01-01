@@ -1,0 +1,3 @@
+TCP, the Transmission Control Protocol, is a connection-oriented transport protocol that delivers a reliable, ordered stream of bytes.
+A TCP connection is opened with a three-way handshake. The client sends a SYN segment, the server replies with SYN-ACK, and the client finishes with an ACK.
+TCP numbers every byte. The receiver returns acknowledgements, and the sender retransmits data that is not acknowledged before a timeout or after three duplicate acknowledgements. Flow control uses the receive window so that a fast sender does not overwhelm a slow receiver. Congestion control uses slow start and congestion avoidance so that the sender does not overload the network.

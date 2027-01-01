@@ -1,0 +1,17 @@
+[
+{"q":"How many layers does the OSI model have?","source":"osi_model.txt"},
+{"q":"What are the steps of the TCP three-way handshake?","source":"tcp.txt"},
+{"q":"How long is the UDP header and what fields does it have?","source":"udp.txt"},
+{"q":"How many usable host addresses are in a /24 subnet?","source":"ip_addressing.txt"},
+{"q":"Which DNS record type gives the mail server of a domain?","source":"dns.txt"},
+{"q":"What does HTTP status code 404 mean?","source":"http.txt"},
+{"q":"Which algorithm does OSPF use to find the shortest path?","source":"routing.txt"},
+{"q":"How does a switch learn MAC addresses?","source":"ethernet_switching.txt"},
+{"q":"What is the difference between symmetric and asymmetric encryption?","source":"security.txt"},
+{"q":"What is an equivalent mutant?","source":"software_testing.txt"},
+{"q":"What do the ACID properties stand for?","source":"databases.txt"},
+{"q":"How does TCP avoid overwhelming a slow receiver?","source":"tcp.txt"},
+{"q":"What is the recipe for chicken biryani?","source":null},
+{"q":"Who won the 1992 Cricket World Cup?","source":null},
+{"q":"How does photosynthesis work in plants?","source":null}
+]

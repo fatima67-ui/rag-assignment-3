@@ -1,0 +1,3 @@
+UDP, the User Datagram Protocol, is a connectionless transport protocol. It does not perform a handshake, does not retransmit lost datagrams and does not guarantee ordering.
+The UDP header is only 8 bytes long and contains four fields: source port, destination port, length and checksum.
+Because it adds very little delay, UDP is used by applications that prefer speed to perfect delivery, such as live video, voice calls, online games and most DNS queries.

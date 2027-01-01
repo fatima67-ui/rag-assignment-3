@@ -1,0 +1,3 @@
+Routing is the process of choosing paths for packets. A router looks up the destination address in its routing table and picks the entry with the longest matching prefix.
+Distance vector protocols such as RIP share distance tables with neighbours and count hops; RIP treats 16 hops as unreachable. Link state protocols such as OSPF flood link information to all routers, and each router runs Dijkstra's shortest path algorithm.
+BGP is the protocol that exchanges routes between autonomous systems on the Internet.

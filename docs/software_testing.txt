@@ -1,0 +1,3 @@
+Unit testing checks one function or class in isolation. Integration testing checks that components work together. A test double such as a fake replaces a slow or unpredictable dependency so that tests are repeatable.
+Line coverage measures which lines ran during the tests, but it does not show whether the assertions would detect a fault.
+Mutation testing makes small changes to the code, called mutants. A mutant is killed when a test fails and survives when all tests pass. An equivalent mutant behaves exactly like the original, so no test can kill it.

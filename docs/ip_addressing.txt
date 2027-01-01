@@ -1,0 +1,3 @@
+An IPv4 address is 32 bits long and is usually written as four decimal numbers separated by dots. A subnet mask separates the network part of the address from the host part.
+CIDR notation such as /24 states how many leading bits belong to the network. A /24 subnet contains 256 addresses, of which 254 can be given to hosts because one is the network address and one is the broadcast address.
+The private IPv4 ranges are 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16. IPv6 addresses are 128 bits long and were introduced because IPv4 addresses were running out.

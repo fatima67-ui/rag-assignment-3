@@ -1,0 +1,3 @@
+HTTP is the application protocol of the web. A client sends a request and a server returns a response. HTTP is stateless, so cookies or tokens are used to remember a user between requests.
+GET reads a resource, POST creates or submits data, PUT replaces a resource and DELETE removes it.
+Status codes are grouped by their first digit. 200 means success, 301 means the resource moved permanently, 404 means not found and 500 means an internal server error. HTTPS is HTTP carried over TLS, which encrypts the traffic.
